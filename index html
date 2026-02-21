@@ -1,0 +1,19 @@
+# Create a new directory for the project
+mkdir victor254-glitch-portfolio
+cd victor-portfolio
+
+# Initialize Git and create a README
+echo "                                  
+git init
+git add README.md
+git commit -m "Initial commit for Victor's portfolio"
+
+                                                       
+git branch -M main
+git remote add origin https:                                        
+
+                
+git push -u origin main
+
+                                               
+echo "<!DOCTYPE html><html>...</
